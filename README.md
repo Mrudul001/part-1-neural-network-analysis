@@ -16,9 +16,7 @@ part-1-neural-network-analysis/
 ├── notebook.ipynb          ← Main analysis notebook
 ├── requirements.txt        ← Python dependencies
 └── results/
-    ├── task1_exploration.png        ← EDA charts
-    ├── task4_evaluation.png         ← Training curves + confusion matrix
-    ├── task5_comparison.png         ← Hyperparameter comparison charts
+    ├── evaluation_outputs.png        
     ├── model_comparison_table.csv   ← Experiment results (data)
     └── model_comparison_table.png   ← Experiment results (visual table)
 ```
